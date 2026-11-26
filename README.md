@@ -1,10 +1,11 @@
 # AI Stock Sentiment Dashboard
 
 A small web app that puts a stock's **price action** and its **news sentiment** on one screen.
+<img width="2868" height="1518" alt="Dashboard screenshot" src="https://github.com/user-attachments/assets/6efee69f-2a67-47aa-b911-17a5070bdd58" />
 
 Type any ticker (QQQ, NVDA, AAPL, ...) and the app shows:
 
-- Daily price chart with 20-day and 50-day moving averages
+- Daily price chart with 20-day, 50-day, 150-day, and 200-day moving averages
 - The latest news headlines for that ticker, each scored for sentiment
 - An average sentiment score (-1 to +1) with a bullish / bearish / neutral read
 
